@@ -1,0 +1,9 @@
+data/local.json
+*.zip
+*.csv
+__pycache__/
+.venv/
+
+*.log
+*.html.bak
+.env
