@@ -1,3 +1,4 @@
-data/local.json
-__pycache__/
+data/*.tmp
+logs/
 .venv/
+__pycache__/
